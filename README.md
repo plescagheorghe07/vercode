@@ -1,52 +1,54 @@
-# VerCode
+# vercode
 
-Un agent de programare în consolă, scris în Rust, asemănător cu Claude Code, OpenAI Codex sau OpenCode. Dezvoltat de Plesca Gheorghe.
+a coding agent for the console, written in Rust, like Claude Code, OpenAI Codex or OpenCode.
 
-Proiectul e la început: deocamdată programul doar afișează numele utilizatorului care îl rulează.
+fully developed by **Plesca Gheorghe**.
 
-## Instalare și rulare
+the project is just starting: for now it loads a config file and prints the user and the model.
 
-Ai nevoie de [Rust](https://www.rust-lang.org/tools/install) și [Git](https://git-scm.com/).
+## install and run
+
+you need [Rust](https://www.rust-lang.org/tools/install) and [Git](https://git-scm.com/).
 
 ```bash
 git clone https://github.com/plescagheorghe07/vercode.git
 cd vercode
-rustc main.rs
+cargo build
 ```
 
-Pornește programul:
+run it:
 
 ```bash
-./main        # Linux / macOS
-.\main.exe    # Windows
+cargo run
 ```
 
-## Current features
+## current features
 
-- Afișează numele utilizatorului care rulează programul
+- shows the name of the user who runs it
+- reads and creates `config.json` in `~/.vercode`
 
-## To be implemented
+## to be implemented
 
-- [ ] Chat interactiv în consolă
-- [ ] Conectare la un model AI
-- [ ] Citirea și editarea fișierelor
-- [ ] Rularea comenzilor, cu confirmare din partea utilizatorului
-- [ ] Fișier de configurare
-- [ ] Istoricul conversațiilor
+- [ ] interactive chat in the console
+- [ ] connect to an ai model
+- [ ] read and edit files
+- [ ] run commands, after the user confirms
+- [x] load and update config file
+- [ ] chat history
 
-## Contribuții
+## contributing
 
-Poți raporta erori sau propune idei în [Issues](https://github.com/plescagheorghe07/vercode/issues). Pentru modificări de cod, discută mai întâi cu autorul.
+report bugs or share ideas in [issues](https://github.com/plescagheorghe07/vercode/issues). talk to the author before changing code.
 
-## Drepturi de autor
+## copyright
 
-© 2026 Plesca Gheorghe. Toate drepturile rezervate.
+© 2026 Plesca Gheorghe. all rights reserved.
 
-Fără acordul scris al autorului, nu este permis:
+without written permission from the author, you may not:
 
-- să vinzi proiectul sau părți din el;
-- să îl incluzi într-un produs sau serviciu plătit, ca subprodus ori componentă;
-- să îl redistribui, modifici sau publici sub alt nume;
-- să elimini mențiunea autorului.
+- sell the project or parts of it;
+- include it in a paid product or service, as a subproduct or component;
+- share, change or publish it under another name;
+- remove the author's name.
 
-Pentru permisiuni sau colaborări, contactează autorul prin [profilul de GitHub](https://github.com/plescagheorghe07).
+for permissions or collaboration, contact the author on [GitHub](https://github.com/plescagheorghe07).
